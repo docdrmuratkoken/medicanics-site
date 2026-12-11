@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /kvkk.html
+Disallow: /gizlilik.html
+
+Sitemap: https://www.muratkoken.com/sitemap.xml
